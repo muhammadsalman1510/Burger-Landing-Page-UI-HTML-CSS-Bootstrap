@@ -1,0 +1,117 @@
+:root {
+  --bs-bg-color: pink;
+  --text-color: #ff7a04;
+  --text-color-2: #ffffff;
+  --bg-Butn: #ffffff;
+  --bg-color1: #ffd0a7;
+  --bg-color2: #ffa453;
+}
+
+/* body{
+    background-color: var(--bs-bg-color);
+} */
+
+html {
+  scroll-behavior: smooth;
+}
+
+.header-section {
+  background-image: linear-gradient(180deg, var(--bg-color1), var(--bg-color2));
+}
+
+.txt {
+  color: var(--text-color-2);
+  font-family: poppins;
+}
+
+.header-background {
+  background-image: url("../images/burger-bg.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: right;
+}
+
+.btn {
+  color: var(--text-color);
+  background-color: var(--bg-Butn);
+  font-weight: 600;
+}
+
+.pg1-flex {
+  color: var(--bg-Butn);
+}
+
+.boxes {
+  height: 90px;
+  margin-bottom: 2rem;
+}
+
+.box1 {
+  width: 150px;
+  height: 90px;
+  background-color: white;
+  z-index: 1;
+}
+
+.box-back {
+  width: 150px;
+  height: 90px;
+  background-color: white;
+  transform: rotate(10deg);
+  z-index: 0;
+}
+
+/* .bi-star-fill, .bi-star-half{
+    color: var(--text-color);
+} */
+
+.pg2-prod1 {
+  background-image: url("../images/pg2-bg.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  height: 28rem;
+}
+
+.fav-icon-pg2 {
+  top: 3rem;
+  right: 1.5rem;
+}
+
+.pg3-bg{
+  background-image: url(../images/pg3/bg.png);
+  width: 99vw;
+  height: 52vh;
+  background-size: cover;
+}
+
+.pg3-row1{
+  color: var(--text-color-2);
+}
+
+.pg4-bg{
+  background-image: url(../images/pg4-bg.png);
+  background-repeat: no-repeat;
+  background-position: bottom;
+  background-size: contain;
+
+}
+
+.sec5-crds{
+  background-color: #ffffff;
+  margin-top: 6.5rem;
+}
+
+.pg5-crd-inner{
+  padding-top: 6rem;
+  color: var(--text-color);
+  padding-bottom: 3rem;
+}
+
+footer{
+  background-color: #FF6947;
+
+}
+
+footer a{
+  text-decoration: none;
+}
